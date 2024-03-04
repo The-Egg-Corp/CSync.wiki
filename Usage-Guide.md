@@ -43,7 +43,7 @@ public ExampleConfig(ConfigFile cfg) : base("MyModName") {
 }
 ```
 
-3. Specify BepInEx dependency
+# 3. Specify BepInEx dependency
 It is recommended you inform **BepInEx** that you depend upon **CSync**.<br>
 You can do this by adding a `BepInDependency` attribute and specifying the GUID of this library. 
 
