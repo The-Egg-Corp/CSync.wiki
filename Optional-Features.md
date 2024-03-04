@@ -17,7 +17,7 @@ public void ExampleConfig(ConfigFile cfg) : base("MyModName") {
 }
 ```
 
-# Events
+# Subcribing to Events
 CSync includes a decent amount of handy events you can hook into if you need.
 
 **SyncComplete** - Invoked when synchronization finishes, even if the host disabled it.
