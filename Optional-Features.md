@@ -18,7 +18,7 @@ public void ExampleConfig(ConfigFile cfg) : base("MyModName") {
 ```
 
 # Subcribing to Events
-CSync includes a decent amount of handy events you can hook into if you need.
+CSync includes a decent amount of handy events you can hook into if needed.
 
 `SyncComplete` - Invoked when synchronization finishes, even if the host disabled it.\
 `SyncReverted` - Invoked whenever the client instance is set back to default and is no longer synced.\
