@@ -15,8 +15,7 @@ We must also mark them with the `[DataMember]` attribute for the serializer to r
 public class ExampleConfig : SyncedConfig<ExampleConfig> {
     public ConfigEntry<float> DISPLAY_DEBUG_INFO { get; private set; }
 
-    [DataMember] public SyncedEntry<float> MOVEMENT_SPEED { get; private set; }
-    [DataMember] public SyncedEntry<float> CLIMB_SPEED { get; private set; }
+    [DataMember] public SyncedEntry<float> EXAMPLE_VAR { get; private set; }
 }
 ```
 
@@ -38,8 +37,8 @@ We can now bind our entries to the BepInEx config file like usual, however we wi
 public ExampleConfig(ConfigFile cfg) : base("MyModName") {
     ConfigManager.Register(this);
 
-    MOVEMENT_SPEED = cfg.BindSyncedEntry("Movement", "fMovementSpeed", 4.1f,
-        "The base speed at which the player moves."
+    EXAMPLE_VAR = cfg.BindSyncedEntry("General", "fExampleVar", 4.1f,
+        "An example of a float value that will be synced."
     );
 }
 ```
