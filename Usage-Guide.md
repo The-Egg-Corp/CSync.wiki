@@ -41,9 +41,15 @@ public ExampleConfig(ConfigFile cfg) : base("MyModName") {
     MOVEMENT_SPEED = cfg.BindSyncedEntry("Movement", "fMovementSpeed", 4.1f,
         "The base speed at which the player moves."
     );
-
-    CLIMB_SPEED = cfg.BindSyncedEntry("Movement", "fClimbSpeed", 3.9f,
-        "The base speed at which the player climbs."
-    );
 }
+```
+
+3. Specify BepInEx dependency
+It is recommended you inform **BepInEx** that you depend upon **CSync**.<br>
+You can do this by adding a `BepInDependency` attribute and specifying the GUID of this library. 
+
+```cs
+[BepInPlugin(PluginInfo.Guid, PluginInfo.Name, PluginInfo.Version)]
+[BepInDependency("io.github.CSync")]
+public class MyPlugin : BaseUnityPlugin
 ```
