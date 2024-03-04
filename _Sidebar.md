@@ -1,3 +1,5 @@
-[Setup](https://github.com/Owen3H/CSync/wiki/Setup)\
-[Usage Guide](https://github.com/Owen3H/CSync/wiki/Usage-Guide)\
-[Optional Features](https://github.com/Owen3H/CSync/wiki/Optional-Features)
+1. [Setup](https://github.com/Owen3H/CSync/wiki/Setup)
+   - 1.1 [NuGet](https://github.com/Owen3H/CSync/wiki/Setup#nuget-recommended) (Recommended)
+   - 1.2 [Manual Reference](https://github.com/Owen3H/CSync/wiki/Setup#manual-reference)
+2. [Usage Guide](https://github.com/Owen3H/CSync/wiki/Usage-Guide)
+3. [Optional Features](https://github.com/Owen3H/CSync/wiki/Optional-Features)
