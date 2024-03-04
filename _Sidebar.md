@@ -1,1 +1,1 @@
-d
+[Setup](https://github.com/Owen3H/CSync/wiki/Setup)
