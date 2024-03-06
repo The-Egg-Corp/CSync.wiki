@@ -1,6 +1,6 @@
 # Setting up CSync
 There are two ways to depend upon **CSync**, but I recommend using the [NuGet package](https://www.nuget.org/packages/Owen3H.BepInEx.CSync).<br>
-This will automatically include both an assembly reference and documentation as opposed to Thunderstore.
+This will automatically include both an assembly reference and documentation as opposed to a manual reference.
 
 ## NuGet (Recommended)
 **1**. Open the terminal in Visual Studio.<br>
