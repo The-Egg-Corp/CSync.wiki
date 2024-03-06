@@ -18,5 +18,5 @@ Alternatively, you can install it visually via the **NuGet** package manager.
 ## Manual Reference
 **1**. Download the latest version of this library.<br>
 **2**. Extract the zip into your game directory root.<br>
-**3**. In your mod's project, add an Assembly Reference to `../BepInEx/plugins/CSync.dll`.
+**3**. In your mod's project, add an Assembly Reference to `../BepInEx/plugins/CSync/CSync.dll`.<br>
 
