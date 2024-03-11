@@ -11,7 +11,7 @@ To do this, you can use the `EnableHostSyncControl` method.
 public void ExampleConfig(ConfigFile cfg) : base("MyModName") {
     ConfigManager.Register(this);
     
-    SYNC_TO_CLIENTS = NewSyncedEntry(ConfigCategory.GENERAL, "bSyncToClients", true,
+    SYNC_TO_CLIENTS = cfg.BindSyncedEntry(ConfigCategory.GENERAL, "bSyncToClients", true,
             "As the host, should clients be forced to use our config values?\n" +
             "Setting this to `false` will allow clients to use their own config."
     );
