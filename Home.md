@@ -5,4 +5,6 @@
 This wiki showcases how to setup and use the library and its features.<br>
 <b>CSync</b> is game-independent and should work with any <b>BepInEx</b> supported game!<br><br>
 <b>NOTE</b>: This documentation refers to v2.0.0 or higher.
+
+If you need any help or want to chat, join my [discord](https://discord.gg/CMyTmUMP2P) :)
 </p>
