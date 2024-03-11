@@ -1,1 +1,1 @@
-If you need support, feel free to join my [discord](https://discord.gg/CMyTmUMP2P) :)
+Feel free to join my [discord](https://discord.gg/CMyTmUMP2P) if you need support.
