@@ -1,5 +1,5 @@
 # 1. Creating a serializable config
-To begin, we will create a new config class (or edit your existing one) and make it inherit from `SyncedConfig`.<br>
+To begin, we will create a new config class (or edit your existing one) and make it inherit from `SyncedConfig`.\
 We must then add the `[DataContract]` attribute for this to be synced with clients.
 
 ```cs
@@ -7,7 +7,7 @@ We must then add the `[DataContract]` attribute for this to be synced with clien
 public class ExampleConfig : SyncedConfig<ExampleConfig>
 ```
 
-Within this class, we can begin writing out our config entries that we want to sync using `SyncedEntry`.<br>
+Within this class, we can begin writing out our config entries that we want to sync using `SyncedEntry`.\
 We must also mark them with the `[DataMember]` attribute for the serializer to recognize them.
 
 ```cs
@@ -20,7 +20,7 @@ public class ExampleConfig : SyncedConfig<ExampleConfig> {
 ```
 
 # 2. Binding config entries
-Before binding, we must do a few things.<br>
+Before binding, we must do a couple of important things.\
 To begin, make sure your config constructor implements `base()` with the GUID of your mod.
 ```cs
 public ExampleConfig(ConfigFile cfg) : base("MyModName")
@@ -44,7 +44,7 @@ public ExampleConfig(ConfigFile cfg) : base("MyModName") {
 ```
 
 # 3. Specify BepInEx dependency
-It is recommended you inform **BepInEx** that you depend upon **CSync**.<br>
+It is recommended you inform **BepInEx** that you depend upon **CSync**.\
 You can do this by adding a `BepInDependency` attribute and specifying the GUID of this library. 
 
 ```cs
@@ -52,3 +52,33 @@ You can do this by adding a `BepInDependency` attribute and specifying the GUID 
 [BepInDependency("io.github.CSync")]
 public class MyPlugin : BaseUnityPlugin
 ```
+
+# 4. Using the config
+To use the config class we just made, create a property with the type of config class we created - "ExampleConfig" in this case.\
+We will then assign this in the `Awake` method passing in the config provided by `BaseUnityPlugin`.
+
+At which point, our main class should look something like so:
+```cs
+public class Plugin : BaseUnityPlugin {
+    internal static new ManualLogSource Logger { get; private set; }
+    public static new ExampleConfig Config { get; private set; }
+
+    Harmony Patcher;
+
+    private void Awake() {
+        Logger = base.Logger;
+        Config = new(base.Config);
+
+        try {
+            Patcher = new(MyPluginInfo.PLUGIN_GUID);
+            Patcher.PatchAll();
+
+            Logger.LogInfo("Plugin loaded.");
+        } catch(Exception e) {
+            Logger.LogError(e);
+        }
+    }
+}
+```
+
+Now we can simply reference `Plugin.Config.EXAMPLE_VAR` from any class!
