@@ -48,7 +48,7 @@ It is recommended you inform **BepInEx** that you depend upon **CSync**.<br>
 You can do this by adding a `BepInDependency` attribute and specifying the GUID of this library. 
 
 ```cs
-[BepInPlugin(PluginInfo.Guid, PluginInfo.Name, PluginInfo.Version)]
+[BepInPlugin(MyPluginInfo.PLUGIN_GUID, MyPluginInfo.PLUGIN_NAME, MyPluginInfo.PLUGIN_VERSION)]
 [BepInDependency("io.github.CSync")]
 public class MyPlugin : BaseUnityPlugin
 ```
