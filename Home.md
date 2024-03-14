@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="230" height="230" src="https://camo.githubusercontent.com/863f0169ee703949a0b9d59e28190b501770df0903d7026451edf741a550d368/68747470733a2f2f6763646e2e7468756e64657273746f72652e696f2f6c6976652f7265706f7369746f72792f69636f6e732f4f77656e33482d4353796e632d312e302e382e706e672e313238783132385f7139352e706e67">
+  <img width="230" height="230" src="https://media.discordapp.net/attachments/1215227926354731029/1217977613176410242/CSyncV69.png?ex=6605fd0b&is=65f3880b&hm=e037a52acf909f9b1605fcaaa67bdb16a41ba194ad04c2cddd675f588d56a4a9&=&format=webp&quality=lossless&width=408&height=408">
 </p>
 <p align="center">
 This wiki showcases how to setup and use the library and its features.<br>
