@@ -42,3 +42,21 @@ void DoSomethingAfterSync(object s, EventArgs e) {
     // Run some logic here
 }
 ```
+
+# Resyncing the config
+> [!NOTE]
+> This feature is only available in v2.3.0 and above.
+
+Once the initial config synchronization has finished after the client joins, you are able to do this again for your own mod.
+
+While the initial sync will usually be enough, there may be edge cases where this is useful.\
+For example if the clients fall out of sync with the host for whatever reason, you can simply call it like so.
+```cs
+[HarmonyPostfix]
+[HarmonyPatch("ExampleMethod")]
+static void DoSomething() {
+    // Your code here
+
+    Plugin.Config.Resync();
+}
+```
