@@ -9,4 +9,4 @@
 3. [Optional Features](https://github.com/Owen3H/CSync/wiki/Optional-Features)\
   3.1. [Allow host sync control](https://github.com/Owen3H/CSync/wiki/Optional-Features#allow-host-to-control-syncing)\
   3.2. [Subscribing to Events](https://github.com/Owen3H/CSync/wiki/Optional-Features#subcribing-to-events)\
-  3.3. [Resyncing the config]()
+  3.3. [Resyncing the config](https://github.com/Owen3H/CSync/wiki/Optional-Features#resyncing-the-config)
