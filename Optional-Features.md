@@ -22,26 +22,77 @@ public void ExampleConfig(ConfigFile cfg) : base("MyModName") {
 ```
 
 # Subcribing to Events
-CSync includes a decent amount of handy events you can hook into if needed.
-
-`SyncComplete` - Invoked when synchronization finishes, even if the host disabled it. (>=2.0.0)\
-`SyncReverted` - Invoked whenever the client instance is set back to default and is no longer synced. (>=2.1.0)\
-`SyncRequested` - Invoked on the host when a client requests to sync. (>=2.2.0)\
-`SyncReceived` - Invoked on the client when they receive the host config. (>=2.2.0)
-
+CSync includes a decent amount of handy events you can hook into if needed.\
 Here is an example of how you would subscribe to one of these.
 ```cs
 public ExampleConfig(ConfigFile cfg) : base("MyModName") {
     ConfigManager.Register(this);
+
     SyncComplete += DoSomethingAfterSync;
+    SyncReverted += DoSomethingAfterRevert;
+
+    SyncRequested += DoSomethingOnRequest;
+    SyncReceived += DoSomethingOnReceive;
 
     // Bind entries etc.
 }
+```
 
-void DoSomethingAfterSync(object s, EventArgs e) {
-    // Run some logic here
+### Event List
+While some of these were introduced in v2.x.x, the examples below show the new v3 usage.
+
+<details>
+  <summary><code>SyncComplete</code></summary>
+<p>Invoked when synchronization finishes, even if the host disabled it.<br>
+To subscribe to this event, a <code>bool</code> parameter is required.</p>
+
+```cs
+void DoSomethingAfterSync(bool succeeded) {
+    if (succeeded) {
+        // Your logic here
+    }
+    else {
+        // Handle sync fail
+    }
 }
 ```
+</details>
+
+<details>
+  <summary><code>SyncReverted</code></summary>
+<p>Invoked whenever the client instance is set back to default and is no longer synced.<br>
+No parameters are required to subscribe to this event.
+
+```cs
+void DoSomethingAfterRevert() {
+   // Your logic here
+}
+```
+</details>
+
+<details>
+  <summary><code>SyncRequested</code></summary>
+<p>Invoked on the host when a client requests to sync.<br>
+To subscribe to this event, a <code>ulong</code> parameter is required.
+
+```cs
+void DoSomethingOnRequest(ulong clientId) {
+    // Your logic here
+}
+```
+</details>
+
+<details>
+  <summary><code>SyncReceived</code></summary>
+<p>Invoked on the client when they receive the host config.<br>
+No parameters are required to subscribe to this event.
+
+```cs
+void DoSomethingOnReceive() {
+    // Your logic here
+}
+```
+</details>
 
 # Resyncing the config
 > [!NOTE]
