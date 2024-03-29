@@ -96,7 +96,7 @@ void DoSomethingOnReceive() {
 
 # Resyncing the config
 > [!NOTE]
-> This feature is only available in v2.3.0 and above.
+> This feature is only available in v3.0.0 and above.
 
 Once the initial config synchronization has finished after the client joins, you are able to do this again for your own mod.
 
