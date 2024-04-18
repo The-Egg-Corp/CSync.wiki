@@ -26,7 +26,8 @@ To begin, make sure your config constructor implements `base()` with the GUID of
 public ExampleConfig(ConfigFile cfg) : base("MyModName")
 ```
 
-Then, add the following line at the top of this constructor.
+Then, add the following line in the constructor.\
+While you should be able to place it anywhere, if you experience issues, try placing it at the top.
 ```cs
 ConfigManager.Register(this);
 ```
