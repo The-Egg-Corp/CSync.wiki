@@ -24,6 +24,8 @@ public void ExampleConfig(ConfigFile cfg) : base("MyModName") {
 # Subcribing to Events
 CSync includes a decent amount of handy events you can hook into if needed.\
 Here is an example of how you would subscribe to one of these.
+
+**NOTE**: You can subscribe to events anywhere within the constructor - the example below is personal preference.
 ```cs
 public ExampleConfig(ConfigFile cfg) : base("MyModName") {
     ConfigManager.Register(this);
@@ -39,7 +41,10 @@ public ExampleConfig(ConfigFile cfg) : base("MyModName") {
 ```
 
 ### Event List
-While some of these were introduced in v2.x.x, the examples below show the new v3 usage.
+While some of these were introduced in `v2.x.x`, they were of the [EventHandler](https://learn.microsoft.com/en-us/dotnet/api/system.eventhandler?view=net-8.0) type and less intuitive compared to [Actions](https://learn.microsoft.com/en-us/dotnet/api/system.action-1?view=net-8.0).\
+Essentially, the syntax `(object sender, EventArgs e)` is no longer needed.
+
+The examples below should show you how to easily use the new `v3.0.0` events.
 
 <details>
   <summary><code>SyncComplete</code></summary>
@@ -47,13 +52,13 @@ While some of these were introduced in v2.x.x, the examples below show the new v
 To subscribe to this event, a <code>bool</code> parameter is required.</p>
 
 ```cs
-void DoSomethingAfterSync(bool succeeded) {
-    if (succeeded) {
-        // Your logic here
+void DoSomethingAfterSync(bool success) {
+    if (!success) {
+        // Handle fail
+        return;
     }
-    else {
-        // Handle sync fail
-    }
+
+    // Succeeded
 }
 ```
 </details>
@@ -94,9 +99,9 @@ void DoSomethingOnReceive() {
 ```
 </details>
 
-# Resyncing the config
+# Resyncing the config [NOT YET IMPLEMENTED]
 > [!NOTE]
-> This feature is only available in v3.0.0 and above.
+> This feature is only available in v3.1.0 and above.
 
 Once the initial config synchronization has finished after the client joins, you are able to do this again for your own mod.
 
