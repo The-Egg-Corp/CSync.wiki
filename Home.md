@@ -3,5 +3,5 @@
 </p>
 <p align="center">
 This wiki showcases how to setup and use the library and its features.<br>
-<b>NOTE</b>: This documentation refers to v2.0.0 or higher.
+<b>NOTE</b>: This documentation refers to v2.0.0 and higher.
 </p>
