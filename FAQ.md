@@ -2,10 +2,17 @@
 There may be multiple reasons for this, but the most common solutions are:<br><br>
 
 - **1**. Making sure your <code>SyncedEntry</code> variables are not prefixed with the <code>static</code> keyword.
-- **2**. Referencing via `.Instance`.
-  - Good: `if (Config.Instance.EXAMPLE_VAR)`. 
-  - Bad: `if (Plugin.Config.EXAMPLE_VAR)`
-- **3**. Only using synced variables once the sync has completed. Use the `SyncComplete` event if necessary.
+- **2**. Referencing via `.Instance` and not through other means.
+```cs
+// GOOD
+if (MyConfig.Instance.EXAMPLE_VAR)
+
+// BAD
+if (MyConfig.Default.EXAMPLE_VAR)
+if (Plugin.MyConfig.EXAMPLE_VAR)
+```
+- **3**. Only using synced variables once the sync has completed.
+   - Use the `SyncComplete` event if necessary.
 
 <p>If these don't solve your problem, please make an issue as it could possibly be a bug.
 
