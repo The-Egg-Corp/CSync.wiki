@@ -7,3 +7,9 @@ This wiki showcases how to setup and use the library and its features.<br>
 CSync will work automatically with games that use Unity NGO.<br>
 Games with custom networking (Valheim, ROR2) are <b>not</b> supported yet!
 </p>
+
+<h2 align="center"> FAQ
+<p align="center"> <b>Q</b>: Why are my variables not syncing?
+<p align="center"> <b>A</b>: There may be multiple reasons for this, but the most common solutions are as follows:<br>
+<b>1</b>. Making sure your variables are not `static`.
+<b>1</b>. Making sure your variables are not `static`.
