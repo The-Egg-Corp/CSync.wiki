@@ -16,6 +16,6 @@ if (Plugin.MyConfig.EXAMPLE_VAR)
 
 <p>If none of these address your problem, please make an issue as it could possibly be a bug.
 
-<h2>My issue isn't covered here?</h2>
+<h2>Where can I get further support?</h2>
 
-If your problem is still not fixed or covered here, please join the [discord](https://discord.gg/CMyTmUMP2P) where I can help you further.
+If your problem is still not fixed or covered here, please join the [discord](https://discord.gg/CMyTmUMP2P) and send a message in the #support channel!
