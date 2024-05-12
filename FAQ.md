@@ -18,4 +18,4 @@ if (Plugin.MyConfig.EXAMPLE_VAR)
 
 <h2>Where can I get further support?</h2>
 
-If your problem is still not fixed or covered here, please join the [discord](https://discord.gg/CMyTmUMP2P) and send a message in the #support channel!
+If your problem is not covered here or remains unfixed, please join the [discord](https://discord.gg/CMyTmUMP2P) and send a message in the `#support` channel!
